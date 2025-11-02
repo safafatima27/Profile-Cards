@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "name": "Alfred Morgan",
+        "image": "images/profile-pic1.jpg",
+        "title": "Brand Designer",
+        "description": "Passionate about creating clean and user-friendly digital experiences that connect with audiences.",
+        "rating": 4.8,
+        "earning": "$45k+",
+        "price": "$45/hr"
+    },
+    {
+       "id": 2,
+       "name": "Sophia Lee",
+       "image": "images/profile-pic2.jpg",
+       "title": "UI/UX Designer",
+       "description": "Focuses on clarity, simplicity, and emotional connection to make designs both intuitive and engaging.",
+       "rating": 5.0,
+       "earning": "$60k+",
+       "price": "$55/hr"
+     },
+     {
+       "id": 3,
+       "name": "Ethan James",
+       "image": "images/profile-pic3.jpg",
+       "title": "Frontend Developer",
+       "description": "Enjoys transforming creative ideas into responsive and interactive web applications.",
+       "rating": 4.7,
+       "earning": "$38k+",
+       "price": "$40/hr"
+     },
+     {
+       "id": 4,
+       "name": "Isabella Carter",
+       "image": "images/profile-pic4.jpg",
+       "title": "Graphic Designer",
+       "description": "Blends creativity with strategy to create visual identities that tell meaningful stories.",
+       "rating": 4.9,
+       "earning": "$52k+",
+       "price": "$50/hr"
+     },
+     {
+       "id": 5,
+       "name": "Liam Bennett",
+       "image": "images/profile-pic5.jpg",
+       "title": "Product Designer",
+       "description": "Believes great design starts with understanding people and solving real-world problems.",
+       "rating": 4.8,
+       "earning": "$47k+",
+       "price": "$48/hr"
+     },
+     {
+       "id": 6,
+       "name": "Ava Mitchell",
+       "image": "images/profile-pic6.jpg",
+       "title": "Illustrator",
+       "description": "Loves bringing ideas to life through colorful and expressive illustrations.",
+       "rating": 4.6,
+       "earning": "$35k+",
+       "price": "$38/hr"
+     },
+     {
+       "id": 7,
+       "name": "Noah Reynolds",
+       "image": "images/profile-pic7.jpg",
+       "title": "Web Developer",
+       "description": "Combines clean code and creative design to deliver smooth and optimized user experiences.",
+       "rating": 4.9,
+       "earning": "$58k+",
+       "price": "$53/hr"
+     },
+     {
+       "id": 8,
+       "name": "Emma Collins",
+       "image": "images/profile-pic8.jpg",
+       "title": "Visual Designer",
+       "description": "Strives to create designs that balance aesthetics, usability, and storytelling.",
+       "rating": 5.0,
+       "earning": "$65k+",
+       "price": "$60/hr"
+     }
+]
